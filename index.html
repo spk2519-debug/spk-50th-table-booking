@@ -1,152 +1,18 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <base target="_top">
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--green:#4e8d48;--green-dark:#28633a;--cream:#fff8dc;--gold:#f3d65b;--red:#b84b37;--line:#dce7d7}
-    *{box-sizing:border-box}body{margin:0;background:#f3f7f0;color:#23352a;font-family:'Prompt',sans-serif}
-    .wrap{max-width:1120px;margin:auto;padding:18px}
-    header{background:linear-gradient(120deg,#fff1a8,#fff9dc);border:1px solid #eadf9b;border-radius:20px;padding:22px;text-align:center}
-    h1{font-size:clamp(22px,4vw,36px);margin:0 0 4px;color:#3c3150}header p{margin:4px 0;color:#5c513e}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
-    .stat{background:white;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
-    .stat b{display:block;font-size:25px}.stat small{color:#718074}
-    .legend{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin:14px 0;color:#536357}
-    .dot{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:middle;margin-right:6px;border:1px solid #c8d5bf}
-    .free-dot{background:#fff}.booked-dot{background:#f3d65b}
-    .stage{max-width:560px;margin:18px auto 12px;background:#777;color:#fff;text-align:center;padding:13px;border-radius:0 0 22px 22px;font-size:24px;font-weight:600}
-    .room{background:#5b914d;border-radius:22px;padding:18px 12px;color:white;box-shadow:inset 0 0 0 5px #4b8242}
-    .aisle-grid{display:grid;grid-template-columns:34px repeat(8,minmax(0,1fr));gap:10px;align-items:center}
-    .row-label{font-size:20px;font-weight:600;text-align:center}
-    .seat{min-width:0;aspect-ratio:1/1;border:2px solid #dbe7c9;border-radius:50%;background:#fffdf0;color:#28372c;font:600 13px 'Prompt',sans-serif;cursor:pointer;position:relative;transition:.15s}
-    .seat.free{background:#fffdf0}.seat.booked{background:#f3d65b;border-color:#e6c33d}
-    .seat:hover{transform:scale(1.07);box-shadow:0 3px 12px #193a2b55;z-index:2}
-    .seat:focus-visible{outline:3px solid #fff;outline-offset:2px}
-    .seat.booked:after{content:'จองแล้ว';position:absolute;left:50%;top:-30px;transform:translateX(-50%);background:#25392b;color:#fff;padding:3px 8px;border-radius:6px;font-size:11px;white-space:nowrap;opacity:0;pointer-events:none}
-    .seat:hover:after{opacity:1}
-    .seat.empty{visibility:hidden;pointer-events:none}
-    .hint{text-align:center;color:#eaf5e4;margin:14px 0 4px;font-size:13px}
-    .actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px 0}
-    button.primary,.secondary{border:0;border-radius:10px;padding:11px 18px;font:500 14px 'Prompt';cursor:pointer}
-    .primary{background:var(--green-dark);color:white}.secondary{background:#e5eee1;color:#34523a}
-    .notice{background:#fff;border:1px solid var(--line);padding:12px;border-radius:12px;margin:12px 0;color:#536357;font-size:13px}
-    footer{text-align:center;color:#718074;font-size:12px;padding:18px}
-    .modal{display:none;position:fixed;inset:0;background:#14231999;z-index:10;align-items:center;justify-content:center;padding:16px}
-    .modal.show{display:flex}.panel{background:white;border-radius:18px;padding:20px;width:min(100%,440px);max-height:90vh;overflow:auto;box-shadow:0 15px 50px #0003}
-    .panel h2{margin:0 0 12px;font-size:21px}.field{margin:10px 0}.field label{display:block;font-size:13px;color:#59685c;margin-bottom:4px}
-    input,select{width:100%;padding:11px;border:1px solid #ccd8ca;border-radius:9px;font:14px 'Prompt';background:white}
-    .panel-actions{display:flex;gap:8px;margin-top:16px}.panel-actions button{flex:1}
-    .close{float:right;border:0;background:#edf2eb;border-radius:50%;width:30px;height:30px;cursor:pointer}
-    #message{margin-top:10px;font-size:13px;color:#a33}.success{color:#28723d!important}
-    @media(max-width:650px){.wrap{padding:10px}.room{padding:12px 6px}.aisle-grid{grid-template-columns:22px repeat(8,minmax(0,1fr));gap:5px}.seat{font-size:10px;border-width:1px}.row-label{font-size:15px}.stats{gap:6px}.stat{padding:8px 3px}.stat b{font-size:21px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ระบบจองโต๊ะจีน 50 ปี SPK</title>
+<meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycby3eLAjX1DLsuEHIWdmk8U_7uPg1h1evDy_vlDAMEs8K8e-Hneu-Olw3zDNjE7y3Vmb/exec">
+<script>
+window.location.replace("https://script.google.com/macros/s/AKfycby3eLAjX1DLsuEHIWdmk8U_7uPg1h1evDy_vlDAMEs8K8e-Hneu-Olw3zDNjE7y3Vmb/exec");
+</script>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>แผนผังโต๊ะจีน</h1>
-    <p><b>งานครบรอบ 50 ปี โรงเรียนส้มป่อยพิทยาคม</b></p>
-    <p>30 ธันวาคม 2569 · หอประชุมส้มป่อยศรีนุสรณ์</p>
-  </header>
-  <section class="stats">
-    <div class="stat"><b id="total">84</b><small>โต๊ะทั้งหมด</small></div>
-    <div class="stat"><b id="booked">-</b><small>จองแล้ว</small></div>
-    <div class="stat"><b id="available">-</b><small>ว่าง</small></div>
-  </section>
-  <div class="legend">
-    <span><i class="dot free-dot"></i>ว่าง — คลิกเพื่อจอง</span>
-    <span><i class="dot booked-dot"></i>จองแล้ว — เลื่อนเมาส์เพื่อดูรุ่น</span>
-    <span>ราคา 1,500 บาท / โต๊ะ</span>
-  </div>
-  <div class="stage">เวที</div>
-  <div class="room"><div id="seating"></div><div class="hint">เลือกโต๊ะว่างเพื่อกรอกข้อมูลการจอง · บนมือถือแตะโต๊ะเพื่อดูสถานะ</div></div>
-  <div class="actions"><button class="secondary" onclick="loadSeats()">รีเฟรชสถานะ</button><button class="secondary" onclick="openAdmin()">ผู้ดูแลระบบ</button></div>
-  <div class="notice">หมายเหตุ: โต๊ะที่แสดงว่าจองแล้วจากผังต้นฉบับ ยังไม่มีชื่อรุ่นกำกับ ระบบจะแสดง “ยังไม่ได้ระบุรุ่น” จนกว่าผู้ดูแลจะเพิ่มข้อมูล</div>
-  <footer>โรงเรียนส้มป่อยพิทยาคม · ระบบจองโต๊ะจีนออนไลน์</footer>
-</div>
-
-<div class="modal" id="bookingModal"><div class="panel">
-  <button class="close" onclick="closeModal('bookingModal')">×</button>
-  <h2>จองโต๊ะ <span id="bookingSeat"></span></h2>
-  <p style="margin-top:-6px;color:#68766b;font-size:13px">ราคา 1,500 บาท / โต๊ะ</p>
-  <div class="field"><label>ชื่อรุ่น / กลุ่มที่จอง *</label><input id="generation" placeholder="เช่น รุ่น 2535 หรือรุ่นศิษย์เก่า"></div>
-  <div class="field"><label>ชื่อผู้จอง *</label><input id="customer" placeholder="ชื่อ-นามสกุล"></div>
-  <div class="field"><label>เบอร์โทรศัพท์ *</label><input id="phone" inputmode="tel" placeholder="หมายเลขโทรศัพท์"></div>
-  <div class="panel-actions"><button class="secondary" onclick="closeModal('bookingModal')">ยกเลิก</button><button class="primary" onclick="submitBooking()">ยืนยันจองโต๊ะ</button></div>
-  <div id="message"></div>
-</div></div>
-
-<div class="modal" id="adminModal"><div class="panel">
-  <button class="close" onclick="closeModal('adminModal')">×</button>
-  <h2>จัดการสถานะโต๊ะ</h2>
-  <div class="field"><label>รหัสผู้ดูแล</label><input id="pin" type="password" placeholder="รหัสผู้ดูแล 6 หลัก"></div>
-  <div class="field"><label>หมายเลขโต๊ะ</label><select id="adminSeat"></select></div>
-  <div class="field"><label>สถานะ</label><select id="adminStatus"><option>ว่าง</option><option>จองแล้ว</option></select></div>
-  <div class="field"><label>ชื่อรุ่น (กรณีจองแล้ว)</label><input id="adminGeneration" placeholder="ระบุชื่อรุ่น"></div>
-  <div class="panel-actions"><button class="secondary" onclick="closeModal('adminModal')">ปิด</button><button class="primary" onclick="saveAdmin()">บันทึก</button></div>
-  <div id="adminMessage"></div>
-  <p style="font-size:12px;color:#788579">รหัสเริ่มต้น 123456 กรุณาเปลี่ยนก่อนเปิดใช้งานจริงในส่วน Script Properties หรือใช้ฟังก์ชัน changeAdminPin()</p>
-</div></div>
-
-<script>
-let seatData=[], selectedSeat='';
-const rows=['A','B','C','D','E','F','G','H','I','J','K'];
-function seatIds(){let a=[];rows.forEach(r=>{let max=(r==='A'||r==='B')?6:8;for(let n=1;n<=max;n++)a.push(r+n)});return a}
-function loadSeats(){
-  google.script.run.withSuccessHandler(data=>{
-    seatData=data.seats||[];render();
-  }).withFailureHandler(err=>alert(err.message||err)).getSeats();
-}
-function render(){
-  const map=Object.fromEntries(seatData.map(s=>[s.id,s]));
-  const root=document.getElementById('seating');root.innerHTML='';
-  rows.forEach(r=>{
-    const grid=document.createElement('div');grid.className='aisle-grid';grid.style.marginBottom='9px';
-    const label=document.createElement('div');label.className='row-label';label.textContent=r;grid.appendChild(label);
-    const nums=(r==='A'||r==='B')?[1,2,3,null,null,4,5,6]:[1,2,3,4,5,6,7,8];
-    nums.forEach(n=>{
-      if(n===null){const spacer=document.createElement('div');spacer.className='seat empty';grid.appendChild(spacer);return}
-      const id=r+n,s=map[id]||{status:'ว่าง',generation:''};
-      const btn=document.createElement('button');btn.className='seat '+(s.status==='จองแล้ว'?'booked':'free');
-      btn.textContent=id;btn.setAttribute('aria-label',id+' '+s.status);
-      btn.title=s.status==='จองแล้ว'?'จองแล้ว · รุ่น: '+(s.generation||'ยังไม่ได้ระบุรุ่น'):'ว่าง · คลิกเพื่อจอง';
-      btn.onclick=()=>clickSeat(id,s);grid.appendChild(btn);
-    });
-    root.appendChild(grid);
-  });
-  const booked=seatData.filter(s=>s.status==='จองแล้ว').length;
-  document.getElementById('total').textContent=seatData.length;
-  document.getElementById('booked').textContent=booked;
-  document.getElementById('available').textContent=seatData.length-booked;
-  const sel=document.getElementById('adminSeat');sel.innerHTML='';
-  seatData.forEach(s=>{let o=document.createElement('option');o.value=s.id;o.textContent=s.id+' · '+s.status;sel.appendChild(o)});
-}
-function clickSeat(id,s){
-  if(s.status==='จองแล้ว'){alert(id+' : จองแล้ว\\nรุ่นที่จอง: '+(s.generation||'ยังไม่ได้ระบุรุ่น'));return}
-  selectedSeat=id;document.getElementById('bookingSeat').textContent=id;
-  ['generation','customer','phone'].forEach(x=>document.getElementById(x).value='');
-  document.getElementById('message').textContent='';
-  document.getElementById('bookingModal').classList.add('show');
-}
-function submitBooking(){
-  const payload={id:selectedSeat,generation:val('generation'),name:val('customer'),phone:val('phone')};
-  if(!payload.generation||!payload.name||!payload.phone){showMsg('message','กรุณากรอกข้อมูลให้ครบ');return}
-  google.script.run.withSuccessHandler(res=>{
-    showMsg('message',res.message,true);loadSeats();setTimeout(()=>closeModal('bookingModal'),1200);
-  }).withFailureHandler(err=>showMsg('message',err.message||String(err)) ).bookSeat(payload);
-}
-function openAdmin(){document.getElementById('adminMessage').textContent='';document.getElementById('adminModal').classList.add('show')}
-function saveAdmin(){
-  const payload={pin:val('pin'),id:val('adminSeat'),status:val('adminStatus'),generation:val('adminGeneration')};
-  google.script.run.withSuccessHandler(res=>{showMsg('adminMessage',res.message,true);loadSeats()})
-    .withFailureHandler(err=>showMsg('adminMessage',err.message||String(err))).adminUpdate(payload);
-}
-function val(id){return document.getElementById(id).value.trim()}
-function showMsg(id,msg,ok=false){const el=document.getElementById(id);el.textContent=msg;el.className=ok?'success':''}
-function closeModal(id){document.getElementById(id).classList.remove('show')}
-loadSeats();
-</script>
-</body></html>
+<p>กำลังเข้าสู่ระบบจองโต๊ะจีน โรงเรียนส้มป่อยพิทยาคม...</p>
+<a href="https://script.google.com/macros/s/AKfycby3eLAjX1DLsuEHIWdmk8U_7uPg1h1evDy_vlDAMEs8K8e-Hneu-Olw3zDNjE7y3Vmb/exec">
+คลิกเพื่อเข้าสู่ระบบจองโต๊ะ
+</a>
+</body>
+</html>
