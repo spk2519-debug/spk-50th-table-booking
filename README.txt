@@ -1,25 +1,23 @@
-วิธีติดตั้งหน้าแรกบน GitHub Pages
+คู่มือติดตั้งหน้าแรก GitHub Pages — SPK 50th
 
-ไฟล์ในชุดนี้:
-- index.html : หน้าแรกเว็บไซต์ มีปุ่มไปหน้าจองโต๊ะ
-- banner-50th.webp : ภาพหัวเว็บที่ผู้ใช้แนบมา
+ไฟล์:
+- index.html
+- banner-50th.webp
 
-ก่อนอัปโหลด:
-1. เปิด index.html ด้วย Notepad หรือ VS Code
-2. ค้นหาคำว่า PASTE_YOUR_APPS_SCRIPT_EXEC_URL_HERE
-3. แทนที่ด้วย URL Web App ของ Google Apps Script ที่ลงท้ายด้วย /exec
-   ตัวอย่างรูปแบบ: https://script.google.com/macros/s/รหัส-deployment/exec
-4. บันทึกไฟล์
+URL Google Apps Script ถูกใส่ไว้ในปุ่มจองโต๊ะแล้ว:
+https://script.google.com/macros/s/AKfycby3eLAjX1DLsuEHIWdmk8U_7uPg1h1evDy_vlDAMEs8K8e-Hneu-Olw3zDNjE7y3Vmb/exec
 
-อัปโหลด:
-1. เข้า GitHub Repository
-2. เปิดโฟลเดอร์หลัก (root) ของ Repository
-3. อัปโหลด index.html และ banner-50th.webp ไว้ระดับเดียวกัน
-4. Commit changes
-5. รอ GitHub Pages อัปเดต แล้วเปิด URL GitHub Pages เดิม
+วิธีอัปเดต GitHub:
+1. เข้า Repository spk-50th-table-booking
+2. เปิดไฟล์ index.html แล้วเลือก Edit (รูปดินสอ) หรืออัปโหลดไฟล์ใหม่เพื่อแทนที่
+3. วาง/อัปโหลด index.html ฉบับนี้
+4. ตรวจสอบว่า banner-50th.webp อยู่ในโฟลเดอร์เดียวกันกับ index.html
+5. กด Commit changes
+6. รอ GitHub Pages อัปเดต แล้วเปิด URL GitHub Pages เดิม
+
+หน้าแรกจะค้างแสดงภาพประชาสัมพันธ์และปุ่ม "คลิกเพื่อจองโต๊ะจีน"
+เมื่อคลิกปุ่มจึงเข้าสู่ Google Apps Script URL ข้างต้น
 
 หมายเหตุ:
-- หน้าแรกนี้จะไม่ redirect อัตโนมัติ ผู้เข้าชมจะเห็นภาพหัวเว็บและปุ่มก่อน
-- เมื่อกดปุ่มจึงเปิด Google Apps Script ในแท็บใหม่
-- ห้ามลบ banner-50th.webp หรือเปลี่ยนชื่อไฟล์ เว้นแต่จะแก้ชื่อใน index.html ด้วย
-- อย่าเผยแพร่ข้อมูลส่วนตัวหรือรหัสผู้ดูแลใน GitHub
+- อย่าลบหรือเปลี่ยนชื่อ banner-50th.webp
+- อย่าใส่รหัส PIN ผู้ดูแลหรือข้อมูลผู้จองลงใน GitHub
